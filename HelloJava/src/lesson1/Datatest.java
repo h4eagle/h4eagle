@@ -29,8 +29,17 @@ public class Datatest {
 		var h = true;
 		System.out.println(h);
 
-		String str1 = "class number one";
+		var str1 = "class number one";
 		System.out.println("문자열 출력: " + str1);
+
+		long kk = 1000;
+		double kkk = (double)kk;
+		double dd = 1.1f;
+		int kk2 = (int)kk;
+
+		char A = 'A';
+		int AA = (int)A;
+		System.out.println(AA);
 	}
 
 }
