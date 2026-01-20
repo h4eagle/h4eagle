@@ -1,0 +1,36 @@
+package lesson1;
+
+public class Datatest {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		byte a = 10;
+		a = 20;
+		System.out.println("a = " + a);
+
+		short b = 1000;
+		System.out.println("b = " + b);
+
+		int c = 100000;
+		System.out.println("c = " + c);
+
+		long d = 1000L;
+		System.out.println("d = " + d);
+
+		float e  = 1.111111111111111111f;
+		System.out.println("e = " + e);
+
+		double f = 1.111111111111111111;//걍 double 사용
+		System.out.println("f = " + f);
+
+		char g = '강';
+		System.out.println(g);
+
+		boolean h = true;
+		System.out.println(h);
+
+		String str1 = "class number one";
+		System.out.println("문자열 출력: " + str1);
+	}
+
+}
