@@ -10,11 +10,11 @@ public class Datatest {
 
 		short b = 1000;
 		System.out.println("b = " + b);
-
-		int c = 100000;
+		//var는 대입하는 값이 명확할 때
+		var c = 1;
 		System.out.println("c = " + c);
 
-		long d = 1000L;
+		var d = 1000L;
 		System.out.println("d = " + d);
 
 		float e  = 1.111111111111111111f;
@@ -26,7 +26,7 @@ public class Datatest {
 		char g = '강';
 		System.out.println(g);
 
-		boolean h = true;
+		var h = true;
 		System.out.println(h);
 
 		String str1 = "class number one";
