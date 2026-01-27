@@ -45,7 +45,7 @@ public class StringTest {
 		String num = String.valueOf(1000);
 
 		System.out.println(num);
-		
+
 	}
 
 

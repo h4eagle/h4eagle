@@ -14,22 +14,15 @@ public class StringTest2 {
 	    System.out.println(poem2);
 
 
-	   String wedding =MessageFormat.format("""
-
+	   /*String wedding =MessageFormat.format("""
 	   		<신부:> {0}
 	   		<신랑>
 	   		 {1}
 
 	   		""");
 
-
 	   System.out.println(wedding);
-
-
-
-
-
-
+*/
 	}
 
 }

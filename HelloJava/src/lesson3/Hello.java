@@ -18,8 +18,8 @@ public class Hello {
 		str2.append(" "+ "삼 번");
 		System.out.println(str2);
 
-		
-		String TextBlock = 
+
+
 
 
 	}
