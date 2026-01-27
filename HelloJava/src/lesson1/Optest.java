@@ -10,7 +10,7 @@ public class Optest {
 		System.out.println(a + b);
 		System.out.println(a - b);
 		System.out.println(a * b);
-		System.out.println(a /(double) b);
+		System.out.println(a / b);
 		System.out.println(a % b);
 	}
 
